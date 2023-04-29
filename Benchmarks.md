@@ -7,7 +7,7 @@ Also, the tables in the current version of this document will be replaced with m
 The quickstart Genspeech dataset referred to in these images can be downloaded from [here](https://github.com/QxLabIreland/datasets).
 Some information on the data:
 
-1. Durations are between approximately 5s and 12s.
+1. Durations are between approximately 5s and 14s.
 2. They contain a single (mono) channel.
 3. They are sampled at 16KHz in PCM_16 format.
 
