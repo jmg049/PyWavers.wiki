@@ -13,6 +13,8 @@ Some information on the data:
 
 PyWavers is compared against SoundFile, ScipyIO and TorchAudio.
 
+The code to benchmark PyWavers can be [found here for now](https://github.com/jmg049/PyWavers-Benchmarks). This will be properly managed in future.
+
 ![Screenshot from 2023-04-29 15-14-51](https://user-images.githubusercontent.com/121042936/235310070-25d31b78-1828-42cb-92aa-787d7766632d.png)
 ** Reading => ** It is clear from the above table that PyWavers is not a winner. There is a significant difference, $~98ms$, between PyWavers and the fastest, Scipy. The performance difference is likely a combination of issues, rather than one thing. The way in which PyO3 is used can probably be improved. The Ndarray crate likely has an overhead, which is discussed more over on the [Wavers wiki](https://github.com/jmg049/wavers/wiki/Benchmarks). This is good, as it means there's room for improvement.
 
